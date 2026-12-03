@@ -1,0 +1,99 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121826;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background-color: #1e293b;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  width: 360px;
+}
+
+.marcador {
+  display: flex;
+  justify-content: space-around;
+  background-color: #0f172a;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 15px 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.elecciones {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.caja-eleccion {
+  background-color: #0f172a;
+  padding: 15px;
+  border-radius: 10px;
+  width: 110px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.etiqueta {
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.icono {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.vs {
+  font-weight: bold;
+  color: #94a3b8;
+}
+
+.botones {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+button {
+  background-color: #38bdf8;
+  color: #0f172a;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #7dd3fc;
+}
+
+#resultado {
+  font-size: 1.1rem;
+  min-height: 45px;
+  margin-bottom: 15px;
+}
+
+.btn-reiniciar {
+  background-color: #475569;
+  color: white;
+  font-size: 0.9rem;
+}
+
+.btn-reiniciar:hover {
+  background-color: #64748b;
+}
